@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit these!)
+.env
+
+# WhatsApp session cache
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# QR code image
+qr.png
+
+# OS files
+.DS_Store
+Thumbs.db

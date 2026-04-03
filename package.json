@@ -1,0 +1,21 @@
+{
+  "name": "job-tracker-wa-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp pintar yang dapat mencatat dan memperbarui status lamaran pekerjaan di Google Spreadsheet secara otomatis dari pesan bahasa natural.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1",
+    "google-auth-library": "^10.6.1",
+    "google-spreadsheet": "^5.2.0",
+    "node-fetch": "^2.7.0",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
